@@ -19,7 +19,7 @@ int main()
     {
         int n;
         cin>>n;
-        for(int p=2;p*p<=n;p++)
+        for(int p=2;p*2<=n;p++)
         {
             if(isprime(p))
             {
